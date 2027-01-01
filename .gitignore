@@ -1,0 +1,14 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+*.exe
+.env
+.env.*
+hosts.yml
+credentials.json
+tokens.json
+*.log
